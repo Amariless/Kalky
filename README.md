@@ -111,6 +111,7 @@ Measured on a Ryzen 7 8700F with CachyOS. A slower computer will give higher fig
 <summary><b>What's new in 1.1</b></summary>
 <br>
 
+- Graphs are about five times quicker to move, zoom and type in, and the AppImage is smaller (1.1.1).
 - Its own title bar, in the same row as the mode, the history and the menu. It takes the colors of each look.
 - Messages use the same style as the window.
 - With Kalky open and idle, it uses no processor at all.
@@ -125,11 +126,11 @@ Open the [latest release](https://github.com/Amariless/Kalky/releases/latest) an
 
 | Your system | File to download | How to install |
 |:---|:---|:---|
-| **Ubuntu 22.04, Linux Mint 21, Debian 13** or newer | `kalky_1.1.0_amd64.deb` | `sudo apt install ./kalky_1.1.0_amd64.deb` |
-| **Fedora** | `kalky-1.1.0-1.x86_64.rpm` | `sudo dnf install ./kalky-1.1.0-1.x86_64.rpm` |
-| **openSUSE** | `kalky-1.1.0-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./kalky-1.1.0-1.x86_64.rpm` |
-| **Arch, CachyOS, EndeavourOS** | `kalky-1.1.0-1-x86_64.pkg.tar.zst` | `sudo pacman -U kalky-1.1.0-1-x86_64.pkg.tar.zst` |
-| **Any other Linux** | `Kalky-1.1.0-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. |
+| **Ubuntu 22.04, Linux Mint 21, Debian 13** or newer | `kalky_1.1.1_amd64.deb` | `sudo apt install ./kalky_1.1.1_amd64.deb` |
+| **Fedora** | `kalky-1.1.1-1.x86_64.rpm` | `sudo dnf install ./kalky-1.1.1-1.x86_64.rpm` |
+| **openSUSE** | `kalky-1.1.1-1.x86_64.rpm` | `sudo zypper install --allow-unsigned-rpm ./kalky-1.1.1-1.x86_64.rpm` |
+| **Arch, CachyOS, EndeavourOS** | `kalky-1.1.1-1-x86_64.pkg.tar.zst` | `sudo pacman -U kalky-1.1.1-1-x86_64.pkg.tar.zst` |
+| **Any other Linux** | `Kalky-1.1.1-x86_64.AppImage` | Make it executable (`chmod +x`) and open it. |
 
 </div>
 
